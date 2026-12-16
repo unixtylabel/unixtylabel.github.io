@@ -20,7 +20,7 @@ html { scroll-behavior: smooth; }
 
 body {
   background-color: var(--brown-dark);
-  background-image: linear-gradient(rgba(36,26,18,0.72), rgba(36,26,18,0.72)), url("assets/textures/manuscript.png");
+  background-image: linear-gradient(rgba(36,26,18,0.72), rgba(36,26,18,0.72)), url("assets/textures/manuscript.jpg");
   background-size: cover;
   background-attachment: fixed;
   color: var(--cream);
@@ -56,7 +56,7 @@ body::after {
 
 /* ---------- home page background ---------- */
 body.home {
-  background-image: linear-gradient(rgba(36,26,18,0.6), rgba(36,26,18,0.6)), url("assets/textures/home-bg.png");
+  background-image: linear-gradient(rgba(36,26,18,0.6), rgba(36,26,18,0.6)), url("assets/textures/home-bg.jpg");
 }
 
 a { color: var(--gold); }
@@ -369,13 +369,13 @@ body.home-tunisia, body.home-pakistan, body.home-morocco, body.home-usa {
   background-attachment: fixed;
 }
 body.home-tunisia {
-  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/tunisia-alley.png");
+  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/tunisia-alley.jpg");
 }
 body.home-pakistan {
-  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/pakistan-collage.png");
+  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/pakistan-collage.jpg");
 }
 body.home-morocco {
-  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/morocco-collage.png");
+  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/morocco-collage.jpg");
 }
 body.home-usa {
   background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/usa-flag.jpg");
