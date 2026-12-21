@@ -212,5 +212,27 @@
   <p>UNIXTY &mdash; an independent house of music, Montreal.</p>
 </footer>
 
+<div id="platform-popup" hidden style="position:fixed;inset:0;background:rgba(20,12,6,.72);z-index:50;display:none;align-items:center;justify-content:center;padding:20px">
+<div style="background:#f3e9d2;color:#2b1d10;border:2px solid #8a6d3b;max-width:380px;width:100%;padding:28px;text-align:center;font-family:Georgia,serif">
+<h3 id="popup-title" style="margin:0 0 6px"></h3><p style="margin:0 0 18px">Listen on</p>
+<div id="popup-links" style="display:grid;gap:10px"></div>
+<button id="popup-close" style="margin-top:20px;background:none;border:1px solid #8a6d3b;padding:8px 22px;font-family:Georgia,serif;cursor:pointer">Close</button>
+</div></div>
+<script>
+document.querySelectorAll('#vault .cover a').forEach(function(a){
+ a.addEventListener('click',function(e){e.preventDefault();
+  var title=a.querySelector('span').textContent;
+  var artist=a.closest('.vault-group').querySelector('h3').textContent;
+  var q=encodeURIComponent(artist+' '+title);
+  var links=[['Spotify',a.href],['Apple Music','https://music.apple.com/us/search?term='+q],['YouTube','https://www.youtube.com/results?search_query='+q],['Deezer','https://www.deezer.com/search/'+q],['TIDAL','https://tidal.com/search?q='+q],['Amazon Music','https://music.amazon.com/search/'+q],['Bandcamp','https://unixty.bandcamp.com']];
+  document.getElementById('popup-title').textContent=title;
+  document.getElementById('popup-links').innerHTML=links.map(function(l){return '<a href="'+l[1]+'" target="_blank" rel="noopener" style="color:#2b1d10;border:1px solid #8a6d3b;padding:10px;text-decoration:none">'+l[0]+'</a>'}).join('');
+  var pop=document.getElementById('platform-popup');pop.hidden=false;pop.style.display='flex';
+ });
+});
+var pop=document.getElementById('platform-popup');
+document.getElementById('popup-close').onclick=function(){pop.hidden=true;pop.style.display='none'};
+pop.addEventListener('click',function(e){if(e.target===pop){pop.hidden=true;pop.style.display='none'}});
+</script>
 </body>
 </html>
