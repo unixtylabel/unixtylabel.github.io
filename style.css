@@ -7,6 +7,26 @@
   src: url("assets/fonts/eternal-ui-regular.ttf") format("truetype");
   font-display: swap;
 }
+@font-face {
+  font-family: "Monsieur La Doulaise";
+  src: url("assets/fonts/monsieur-la-doulaise.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Rockstar";
+  src: url("assets/fonts/rockstar-extrabold.otf") format("opentype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Nastaliq Urdu";
+  src: url("assets/fonts/noto-nastaliq-urdu.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans Tifinagh";
+  src: url("assets/fonts/noto-sans-tifinagh.ttf") format("truetype");
+  font-display: swap;
+}
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -113,11 +133,38 @@ h1, h2 {
   font-weight: 600;
   line-height: 1.15;
 }
-h1.kadatonical-name {
+.kadatonical-name {
   font-family: "Eternal UI", "Cormorant Garamond", Georgia, serif;
   font-weight: 400;
   letter-spacing: 0.02em;
 }
+.unis-name {
+  font-family: "Monsieur La Doulaise", "Cormorant Garamond", Georgia, serif;
+  font-weight: 400;
+  font-size: 84px;
+  line-height: 1;
+}
+.fxtty-name {
+  font-family: "Rockstar", "Cormorant Garamond", Georgia, serif;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+.hn-name {
+  font-family: "Noto Nastaliq Urdu", serif;
+  font-weight: 600;
+  font-size: 56px;
+  line-height: 2;
+}
+.y4me-name {
+  font-family: "Noto Sans Tifinagh", "Cormorant Garamond", Georgia, serif;
+  font-weight: 400;
+  font-size: 72px;
+  letter-spacing: 0.08em;
+}
+h3.unis-name { font-size: 56px; }
+h3.hn-name { font-size: 38px; line-height: 1.9; }
+h3.y4me-name { font-size: 48px; }
+h3.kadatonical-name, h3.fxtty-name { font-size: 30px; }
 h2 {
   font-size: 42px;
   text-align: center;
