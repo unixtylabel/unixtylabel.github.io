@@ -199,6 +199,11 @@ h2::after, .artist-page h1::after {
   text-align: center;
   box-shadow: 0 6px 18px rgba(0,0,0,0.35);
 }
+.artist-center {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: min(100%, calc(50% - 14px));
+}
 .artist img.portrait {
   width: 100%;
   aspect-ratio: 4 / 5;
@@ -391,6 +396,7 @@ body.home-florida {
   .hero h1 img { width: min(420px, 88%); }
   h2 { font-size: 32px; }
   .roster { grid-template-columns: 1fr; }
+  .artist-center { width: 100%; }
   .covers { grid-template-columns: repeat(2, 1fr); }
   .candelabra { width: 120px; left: -14px; top: -16px; }
   .framed { border-width: 34px; border-image-width: 34px; padding: 18px; }
