@@ -475,3 +475,12 @@ body.home-florida {
   body::before, body::after { width: 170px; height: 170px; }
   .page { padding: 0 16px 80px; }
 }
+
+/* phones that report a desktop-width viewport */
+@media (max-device-width: 720px) {
+  .roster { grid-template-columns: 1fr; }
+  .artist-center { width: 100%; max-width: 100%; justify-self: stretch; }
+  .artist { padding: 18px 14px; }
+  .page { padding: 0 16px 80px; }
+  h3.kadatonical-name, h3.fxtty-name { font-size: 34px; }
+}
