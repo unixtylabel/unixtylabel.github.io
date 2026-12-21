@@ -149,12 +149,11 @@ h1, h2 {
   font-weight: 800;
   letter-spacing: 0.04em;
 }
-.hn-name {
-  font-family: "Noto Nastaliq Urdu", serif;
-  font-weight: 600;
-  font-size: 56px;
-  line-height: 2;
+.hn-name img {
+  width: min(380px, 85%);
+  height: auto;
 }
+h3.hn-name img { width: min(280px, 85%); }
 .y4me-name {
   font-family: "Noto Sans Tifinagh", "Cormorant Garamond", Georgia, serif;
   font-weight: 400;
@@ -162,7 +161,6 @@ h1, h2 {
   letter-spacing: 0.08em;
 }
 h3.unis-name { font-size: 56px; }
-h3.hn-name { font-size: 38px; line-height: 1.9; }
 h3.y4me-name { font-size: 48px; }
 h3.kadatonical-name, h3.fxtty-name { font-size: 30px; }
 h2 {
