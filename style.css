@@ -150,10 +150,12 @@ h1, h2 {
   letter-spacing: 0.04em;
 }
 .hn-name img {
-  width: min(380px, 85%);
+  display: block;
+  margin: 0 auto;
+  width: min(260px, 70%);
   height: auto;
 }
-h3.hn-name img { width: min(280px, 85%); }
+h3.hn-name img { width: min(200px, 70%); }
 .y4me-name {
   font-family: "Noto Sans Tifinagh", "Cormorant Garamond", Georgia, serif;
   font-weight: 400;
@@ -278,6 +280,10 @@ h2::after, .artist-page h1::after {
   font-size: 34px;
   margin-bottom: 6px;
 }
+.artist h3.unis-name { font-family: "Monsieur La Doulaise", Georgia, serif; }
+.artist h3.fxtty-name { font-family: "Rockstar", Georgia, serif; }
+.artist h3.kadatonical-name { font-family: "Eternal UI", Georgia, serif; }
+.artist h3.y4me-name { font-family: "Noto Sans Tifinagh", Georgia, serif; }
 .artist h3 a { color: var(--cream); text-decoration: none; }
 .artist h3 a:hover { color: var(--gold); }
 .artist p { font-size: 18px; margin-bottom: 12px; }
