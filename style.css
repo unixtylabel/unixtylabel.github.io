@@ -2,6 +2,12 @@
    Every image on this site is a file Younes supplied. No generated imagery,
    no templates, no frameworks. Palette: dark brown, parchment, cream. */
 
+@font-face {
+  font-family: "Eternal UI";
+  src: url("assets/fonts/eternal-ui-regular.ttf") format("truetype");
+  font-display: swap;
+}
+
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
@@ -106,6 +112,11 @@ h1, h2 {
   font-family: "Cormorant Garamond", Georgia, serif;
   font-weight: 600;
   line-height: 1.15;
+}
+h1.kadatonical-name {
+  font-family: "Eternal UI", "Cormorant Garamond", Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
 }
 h2 {
   font-size: 42px;
