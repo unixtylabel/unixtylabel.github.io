@@ -363,7 +363,7 @@ footer.site .bunny { width: 74px; margin: 0 auto 14px; opacity: 0.85; }
   box-shadow: 0 4px 12px rgba(0,0,0,0.35);
 }
 /* ---------- homeland backgrounds: one per artist page ---------- */
-body.home-tunisia, body.home-pakistan, body.home-morocco, body.home-usa {
+body.home-tunisia, body.home-pakistan, body.home-morocco, body.home-usa, body.home-florida {
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
@@ -378,8 +378,13 @@ body.home-morocco {
   background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/morocco-collage.jpg");
 }
 body.home-usa {
-  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/usa-flag.jpg");
+  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/south-dakota-church.jpg");
 }
+body.home-florida {
+  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/florida-skyline.jpg");
+}
+.artist img.logo-wide { width: 260px; max-width: 100%; }
+.artist-page img.logo-wide { width: 520px; max-width: 100%; }
 
 /* ---------- small screens ---------- */
 @media (max-width: 720px) {
