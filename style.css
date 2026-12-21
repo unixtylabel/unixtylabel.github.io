@@ -138,7 +138,7 @@ h1, h2 {
 .kadatonical-name {
   font-family: "Eternal UI", "Cormorant Garamond", Georgia, serif;
   font-weight: 400;
-  font-size: 54px;
+  font-size: clamp(32px, 11vw, 54px);
   letter-spacing: 0.02em;
 }
 .unis-name {
@@ -150,7 +150,7 @@ h1, h2 {
 .fxtty-name {
   font-family: "Rockstar", "Cormorant Garamond", Georgia, serif;
   font-weight: 800;
-  font-size: 58px;
+  font-size: clamp(32px, 11vw, 58px);
   letter-spacing: 0.04em;
 }
 .hn-name img {
@@ -168,7 +168,7 @@ h3.hn-name img { width: min(200px, 70%); }
 }
 h3.unis-name { font-size: 56px; }
 h3.y4me-name { font-size: 48px; }
-h3.kadatonical-name, h3.fxtty-name { font-size: 40px; }
+h3.kadatonical-name, h3.fxtty-name { font-size: clamp(26px, 8.5vw, 40px); overflow-wrap: break-word; }
 h2 {
   font-size: 42px;
   text-align: center;
@@ -462,7 +462,9 @@ body.home-florida {
   .hero h1 img { width: min(420px, 88%); }
   h2 { font-size: 32px; }
   .roster { grid-template-columns: 1fr; }
-  .artist-center { width: 100%; }
+  .artist-center { width: 100%; max-width: 100%; justify-self: stretch; }
+  .artist { padding: 18px 14px; }
+  .artist p { font-size: 17px; }
   .covers { grid-template-columns: repeat(2, 1fr); }
   .candelabra { width: 120px; left: -14px; top: -16px; }
   .framed { border-width: 34px; border-image-width: 34px; padding: 18px; }
@@ -471,5 +473,5 @@ body.home-florida {
   .pair { grid-template-columns: 1fr; }
   body { font-size: 18px; }
   body::before, body::after { width: 170px; height: 170px; }
-  .page { padding: 0 34px 80px; }
+  .page { padding: 0 16px 80px; }
 }
