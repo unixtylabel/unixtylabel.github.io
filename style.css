@@ -46,7 +46,7 @@ html { scroll-behavior: smooth; }
 
 body {
   background-color: var(--brown-dark);
-  background-image: linear-gradient(rgba(36,26,18,0.72), rgba(36,26,18,0.72)), url("assets/textures/manuscript.jpg");
+  background-image: linear-gradient(rgba(36,26,18,0.72), rgba(36,26,18,0.72)), url("assets/textures/manuscript.webp");
   background-size: cover;
   background-attachment: fixed;
   color: var(--cream);
@@ -65,7 +65,7 @@ body::before {
   width: 220px;
   height: 220px;
   opacity: 0.35;
-  background: url("assets/decorations/corner-frame-white-transparent.png") top left / contain no-repeat;
+  background: url("assets/decorations/corner-frame-white-transparent.webp") top left / contain no-repeat;
   pointer-events: none;
   z-index: 60;
 }
@@ -76,7 +76,7 @@ body::after {
   width: 220px;
   height: 220px;
   opacity: 0.35;
-  background: url("assets/decorations/corner-frame-white-transparent.png") top left / contain no-repeat;
+  background: url("assets/decorations/corner-frame-white-transparent.webp") top left / contain no-repeat;
   transform: rotate(180deg);
   pointer-events: none;
   z-index: 60;
@@ -84,7 +84,7 @@ body::after {
 
 /* ---------- home page background ---------- */
 body.home {
-  background-image: linear-gradient(rgba(36,26,18,0.6), rgba(36,26,18,0.6)), url("assets/textures/home-bg.jpg");
+  background-image: linear-gradient(rgba(36,26,18,0.6), rgba(36,26,18,0.6)), url("assets/textures/home-bg.webp");
 }
 
 a { color: var(--gold); }
@@ -220,7 +220,7 @@ h2::after, .artist-page h1::after {
 }
 .framed {
   border: 54px solid transparent;
-  border-image: url("assets/decorations/ornate-frame-white-transparent.png") 210 fill / 54px;
+  border-image: url("assets/decorations/ornate-frame-white-transparent.webp") 210 fill / 54px;
   background-color: var(--brown);
   padding: 26px 30px;
   text-align: center;
@@ -331,7 +331,7 @@ h2::after, .artist-page h1::after {
 /* ---------- update log (parchment) ---------- */
 .log {
   background-color: var(--parchment);
-  background-image: url("assets/textures/parchment-grain.jpg");
+  background-image: url("assets/textures/parchment-grain.webp");
   background-size: cover;
   color: var(--ink);
   padding: 34px 38px;
@@ -409,7 +409,7 @@ footer.site .bunny { width: 74px; margin: 0 auto 14px; opacity: 0.85; }
   background: var(--parchment);
   padding: 0;
   border: 22px solid transparent;
-  border-image: url("assets/decorations/frame-photo-white-transparent.png") 420 fill / 22px;
+  border-image: url("assets/decorations/frame-photo-white-transparent.webp") 420 fill / 22px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.35);
 }
 
@@ -440,19 +440,19 @@ body.home-tunisia, body.home-pakistan, body.home-morocco, body.home-usa, body.ho
   background-attachment: fixed;
 }
 body.home-tunisia {
-  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/tunisia-alley.jpg");
+  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/tunisia-alley.webp");
 }
 body.home-pakistan {
-  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/pakistan-collage.jpg");
+  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/pakistan-collage.webp");
 }
 body.home-morocco {
-  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/morocco-collage.jpg");
+  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/morocco-collage.webp");
 }
 body.home-usa {
-  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/south-dakota-church.jpg");
+  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/south-dakota-church.webp");
 }
 body.home-florida {
-  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/florida-skyline.jpg");
+  background-image: linear-gradient(rgba(36,26,18,0.7), rgba(36,26,18,0.7)), url("assets/homelands/florida-skyline.webp");
 }
 .artist img.logo-wide { width: 260px; max-width: 100%; }
 .artist-page img.logo-wide { width: 520px; max-width: 100%; }
