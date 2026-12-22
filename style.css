@@ -484,3 +484,24 @@ body.home-florida {
   .page { padding: 0 16px 80px; }
   h3.kadatonical-name, h3.fxtty-name { font-size: 34px; }
 }
+
+@font-face{font-family:"Noto Serif Display";src:url("assets/fonts/noto-serif-display-italic.ttf") format("truetype");font-style:italic;font-display:swap}
+.hn-english{display:block;font-family:"Noto Serif Display",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:.02em;color:var(--cream)}
+.artist img.logo{height:90px;object-fit:contain;margin:0 auto 12px}
+.artist h3{height:76px;display:flex;align-items:center;justify-content:center;margin:0 0 6px;line-height:1}
+.artist h3.hn-name a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.artist h3.hn-name img{width:auto;max-width:200px;max-height:42px;object-fit:contain}
+.artist h3 .hn-english{font-size:30px;line-height:1}
+.artist-page img.logo{height:120px;object-fit:contain;margin:0 auto 18px}
+.artist-page h1{height:110px;display:flex;align-items:center;justify-content:center;margin:0;line-height:1}
+.artist-page h1.hn-name{flex-direction:column;gap:4px}
+.artist-page h1.hn-name img{width:auto;max-width:300px;max-height:58px;object-fit:contain}
+.artist-page h1 .hn-english{font-size:42px;line-height:1}
+.artist-page h1::after{display:none}
+.artist{display:flex;flex-direction:column;height:100%}
+.artist p{min-height:72px;display:flex;align-items:flex-start;justify-content:center;margin:0 0 12px}
+.artist .links{margin-top:auto;min-height:28px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 16px}
+.artist .links a{margin:0}
+.artist-page .bio{min-height:76px;display:flex;align-items:flex-start;justify-content:center}
+.artist-page .links{min-height:30px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 20px}
+.artist-page .links a{margin:0}
