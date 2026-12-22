@@ -1,0 +1,4 @@
+Contact: mailto:unixtylabel@gmail.com
+Expires: 2027-12-22T00:00:00.000Z
+Preferred-Languages: en, fr
+Canonical: https://unixtylabel.com/.well-known/security.txt
