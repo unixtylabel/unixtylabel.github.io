@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://unixtylabel.github.io/sitemap.xml
+Sitemap: https://unixtylabel.com/sitemap.xml
