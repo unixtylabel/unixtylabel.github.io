@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://unixtylabel.com/</loc></url>
-  <url><loc>https://unixtylabel.com/unis.html</loc></url>
-  <url><loc>https://unixtylabel.com/hn.html</loc></url>
-  <url><loc>https://unixtylabel.com/y4me.html</loc></url>
-  <url><loc>https://unixtylabel.com/fxtty.html</loc></url>
-  <url><loc>https://unixtylabel.com/kadatonical.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://unixtylabel.com/</loc><lastmod>2026-12-21</lastmod><image:image><image:loc>https://unixtylabel.com/assets/logos/unixty-logo-white.png</image:loc></image:image></url>
+<url><loc>https://unixtylabel.com/unis.html</loc><lastmod>2026-12-21</lastmod><image:image><image:loc>https://unixtylabel.com/assets/photos/unis.jpg</image:loc></image:image></url>
+<url><loc>https://unixtylabel.com/hn.html</loc><lastmod>2026-12-21</lastmod><image:image><image:loc>https://unixtylabel.com/assets/photos/hn.jpg</image:loc></image:image></url>
+<url><loc>https://unixtylabel.com/y4me.html</loc><lastmod>2026-12-21</lastmod><image:image><image:loc>https://unixtylabel.com/assets/photos/y4me.jpg</image:loc></image:image></url>
+<url><loc>https://unixtylabel.com/fxtty.html</loc><lastmod>2026-12-21</lastmod><image:image><image:loc>https://unixtylabel.com/assets/photos/fxtty.jpg</image:loc></image:image></url>
+<url><loc>https://unixtylabel.com/kadatonical.html</loc><lastmod>2026-12-21</lastmod><image:image><image:loc>https://unixtylabel.com/assets/photos/kadatonical.jpg</image:loc></image:image></url>
 </urlset>
