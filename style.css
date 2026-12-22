@@ -507,7 +507,7 @@ body.home-florida {
 .artist-page .links a{margin:0}
 .artist h3.hn-english{font-size:42px}
 .artist-page h1.hn-english{font-size:64px}
-.artist p:not(.links){height:84px;min-height:84px}
-.artist-page .bio{height:84px;min-height:84px}
+.artist p:not(.links){height:auto;min-height:84px}
+.artist-page .bio{height:auto;min-height:84px}
 .artist-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 18px;margin-top:18px}
 @media(max-width:720px){.artist p:not(.links),.artist-page .bio{height:auto;min-height:0}.artist .links,.artist-page .links{margin-top:14px}}
