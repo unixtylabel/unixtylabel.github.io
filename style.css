@@ -510,3 +510,4 @@ body.home-florida {
 .artist p:not(.links){height:84px;min-height:84px}
 .artist-page .bio{height:84px;min-height:84px}
 .artist-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 18px;margin-top:18px}
+@media(max-width:720px){.artist p:not(.links),.artist-page .bio{height:auto;min-height:0}.artist .links,.artist-page .links{margin-top:14px}}
